@@ -35,7 +35,7 @@ const footer = () => {
             </h4>
             <div className='flex items-center gap-4'>
               <div className='footer-icons'>
-                <Link href='https://facebook.com'>
+                <Link href='https://www.meshprojukti.cloud/'>
                   <Image
                     src={'/images/footer/vec.svg'}
                     alt='facebook'
@@ -45,7 +45,7 @@ const footer = () => {
                 </Link>
               </div>
               <div className='footer-icons'>
-                <Link href='https://twitter.com'>
+                <Link href='https://www.meshprojukti.cloud/'>
                   <Image
                     src={'/images/footer/twitter.svg'}
                     alt='twitter'
@@ -55,7 +55,7 @@ const footer = () => {
                 </Link>
               </div>
               <div className='footer-icons'>
-                <Link href='https://instagram.com'>
+                <Link href='https://www.meshprojukti.cloud/'>
                   <Image
                     src={'/images/footer/instagram.svg'}
                     alt='instagram'
@@ -93,14 +93,7 @@ const footer = () => {
           <div className='mt-4 grid grid-cols-1 gap-y-10 gap-x-16 sm:grid-cols-2 xl:gap-x-8'>
             <div>
               <p className='text-center md:text-start text-white text-lg'>
-                @2025 - All Rights Reserved by{' '}
-                <Link
-                  href='https://getnextjstemplates.com/'
-                  target='_blank'
-                  className='hover:text-white/60 hover:underline'>
-                  {' '}
-                  GetNextJsTemplates.com
-                </Link>
+                @2025 - All Rights Reserved by FluvoSoft
               </p>
             </div>
             <div className='flex justify-center md:justify-end'>
